@@ -1,0 +1,21 @@
+{
+  "name": "electron-test",
+  "version": "1.0.0",
+  "description": "Test app",
+  "main": "main.js",
+  "scripts": {
+    "build:win": "electron-builder build -w nsis:x64",
+    "build:linux": "electron-builder build -l deb"
+  },
+  "keywords": [],
+  "author": {
+    "name": "Test",
+    "email": "test@xx.yy"
+  },
+  "homepage": "https://test.xyz/",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^41.1.0",
+    "electron-builder": "^26.8.1"
+  }
+}
